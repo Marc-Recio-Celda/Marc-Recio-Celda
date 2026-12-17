@@ -1,64 +1,103 @@
-<div align="center">
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
+    <img alt="Marc Recio — Plant Breeding · Data Science · Verifiable AI Systems" src="assets/hero-light.svg" width="100%">
+  </picture>
+</p>
 
-# Hi, I'm Marc Recio.
+<p align="center">
+  <a href="https://marc-recio-celda.github.io/Portfolio/"><strong>Portfolio</strong></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://github.com/Marc-Recio-Celda/Aevifex-public"><strong>Aevifex Harness</strong></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://marc-recio-celda.github.io/Aevifex-public/"><strong>Lifecycle Animation</strong></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://marc-recio-celda.github.io/Portfolio/cv.pdf"><strong>CV (PDF)</strong></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/marc-recio-05b085211"><strong>LinkedIn</strong></a>
+  &nbsp;&nbsp;·&nbsp;&nbsp;
+  <a href="mailto:marcreciocel@gmail.com"><strong>Email</strong></a>
+</p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2600&pause=900&color=2E7D5B&center=true&vCenter=true&width=640&lines=Plant+breeder+by+training;Data+scientist+who+builds+AI+systems;Language-model+pipelines+for+genomics+literature;Automate+the+repetitive%2C+keep+the+creative" alt="Plant breeder by training · Data scientist who builds AI systems" />
+<br>
 
-**I build language-model pipelines that curate the genomics literature, and keep growing in machine learning, deep learning and data analysis.**
-
-[![Portfolio](https://img.shields.io/badge/Portfolio-marc--recio--celda.github.io-2E7D5B?style=for-the-badge)](https://marc-recio-celda.github.io/Portfolio/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Marc_Recio-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/marc-recio-05b085211)
-
-</div>
-
-Curiosity took me from food science to plant breeding, then to data science, where I found my vocation: data, models and AI systems. That path feeds my creativity — I often find common patterns in very different areas.
-
-## The work I would show first
-
-- **[Aevifex-public](https://github.com/Marc-Recio-Celda/Aevifex-public)** — how I work. A personal harness for working with AI agents: rules agents read first, plans any agent can resume, guards, and checks tested on planted faults. Agents do the work; nothing ships without my yes. A museum of my method, without my data.
-- **Human-in-the-loop gene curation** — my master's thesis: language models read the papers, tested code makes the calls, a curator holds two gates. Improving the gene reference catalogues of PlantaeViz species. *(In progress; write-up in the portfolio.)*
-- **[DS-miniprojects](https://github.com/Marc-Recio-Celda/DS-miniprojects)** — short projects from my formation process: ML notebooks, R, and scraping with a dataset archived on Zenodo.
-- **A chemical screen for heat-stressed pollen** — my plant-breeding thesis: 800 compounds down to 8 candidates, in an assay I designed and a robot plated. Graded 10/10. *(Write-up in the portfolio.)*
-
-<div align="center">
-
-<a href="https://github.com/Marc-Recio-Celda/Aevifex-public">
-  <img src="https://marc-recio-celda.github.io/Portfolio/work/aevifex/harness-map.svg" alt="The Aevifex harness: how the pieces of my agent system fit together" width="820" />
-</a>
-
-*The Aevifex harness — the system behind the work above. Click through to the public cut.*
-
-</div>
-
-## How I work
-
-I built my own methodology around AI tools to solve problems fast — and to keep learning while the agents work. Everything an agent needs to continue a piece of work is written down, so a fresh session resumes it from files alone. Trusted once a test tried to break it.
-
-## Where I'm headed
-
-Towards research where plant biology meets AI: literature-scale curation, genomics, and agent systems that a scientist can actually trust. Currently finishing my data science master's thesis and looking for the right doctoral home for that crossing.
-
-## Toolkit
-
-<div align="center">
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![R](https://img.shields.io/badge/R-276DC3?style=flat-square&logo=r&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
-![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-
-</div>
+Curiosity took me from food science to plant breeding, and from there into data science and AI systems. Working across both wet-lab assays and machine learning shaped how I build software: treat automated tools like experiments — verify every check against positive and negative controls, keep provenance intact, and make every project raise the starting floor for the next one.
 
 ---
 
-<div align="center">
+### Selected Work
 
-Full write-ups, experience and studies: **[marc-recio-celda.github.io/Portfolio](https://marc-recio-celda.github.io/Portfolio/)**
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <p><strong><a href="https://github.com/Marc-Recio-Celda/Aevifex-public">Aevifex</a></strong><br><sub><code>Flagship · Apache 2.0</code></sub></p>
+      <p>A compounding second brain (<code>NEXUS</code>) paired with a verifiable agent harness that keeps plans, provenance, and safety rules under deterministic control. Verified by <strong>3,989</strong> automated checks across <strong>32</strong> suites (3,052 <code>PreToolUse</code> guard checks with 15 tracked gaps, 869 planted-fault checks, and 68 unit tests over 95 train/validation eval scenarios).</p>
+      <p><a href="https://github.com/Marc-Recio-Celda/Aevifex-public">Repo&nbsp;→</a> · <a href="https://marc-recio-celda.github.io/Aevifex-public/">Lifecycle&nbsp;→</a> · <a href="https://marc-recio-celda.github.io/Aevifex-public/demo/plan-tracker/">Plan&nbsp;(ES)&nbsp;→</a> · <a href="https://marc-recio-celda.github.io/Aevifex-public/demo/design-review/">Review&nbsp;Gate&nbsp;→</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong><a href="https://marc-recio-celda.github.io/Portfolio/work/tfm/">Genomics Literature Curation</a></strong><br><sub><code>MSc Thesis · In Progress</code></sub></p>
+      <p>Human-in-the-loop AI workflow improving gene reference catalogues for <code>PlantaeViz</code> species: language models extract structured biological assertions from full-text papers, deterministic Python validates gene identifiers and schemas against a gold set, and a curator holds two explicit approval gates.</p>
+      <p><a href="https://marc-recio-celda.github.io/Portfolio/work/tfm/">Read full write-up →</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <p><strong><a href="https://marc-recio-celda.github.io/Portfolio/work/tfm-plant-breeding/">Chemical Screen for Heat-Stressed Pollen</a></strong><br><sub><code>Plant Breeding MSc · 10/10</code></sub></p>
+      <p>Designed a high-throughput pollen thermotolerance assay and automated robotic plating workflow, screening <strong>800</strong> compounds down to <strong>8</strong> reproducible candidates under controlled stress conditions.</p>
+      <p><a href="https://marc-recio-celda.github.io/Portfolio/work/tfm-plant-breeding/">Read full write-up →</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <p><strong><a href="https://github.com/Marc-Recio-Celda/DS-miniprojects">DS-miniprojects</a></strong><br><sub><code>ML · R / Python · Zenodo</code></sub></p>
+      <p>Self-contained statistical modeling, machine learning benchmarks, and reproducible web-scraping pipelines with datasets archived openly on Zenodo.</p>
+      <p><a href="https://github.com/Marc-Recio-Celda/DS-miniprojects">Explore repository →</a></p>
+    </td>
+  </tr>
+</table>
 
-</div>
+---
+
+### How I Work
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/pillars-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="assets/pillars-light.svg">
+    <img alt="01 Compounding Foundation (NEXUS) and 02 Experimental Rigor Over Prose" src="assets/pillars-light.svg" width="100%">
+  </picture>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Marc-Recio-Celda/Aevifex-public">
+    <img src="https://raw.githubusercontent.com/Marc-Recio-Celda/Aevifex-public/main/docs/assets/harness-map.svg" alt="The Aevifex harness: how the compounding NEXUS knowledge vault and guarded agent execution loop fit together" width="920">
+  </a>
+</p>
+
+<p align="center">
+  <sub>
+    The system behind the work above &nbsp;·&nbsp;
+    <a href="https://github.com/Marc-Recio-Celda/Aevifex-public"><strong>Inspect the code</strong></a> &nbsp;·&nbsp;
+    <a href="https://marc-recio-celda.github.io/Aevifex-public/"><strong>Animated lifecycle</strong></a> &nbsp;·&nbsp;
+    <a href="https://marc-recio-celda.github.io/Aevifex-public/demo/plan-tracker/"><strong>Live plan tracker (Spanish UI)</strong></a> &nbsp;·&nbsp;
+    <a href="https://marc-recio-celda.github.io/Aevifex-public/demo/design-review/"><strong>Design review gate</strong></a>
+  </sub>
+</p>
+
+---
+
+### Research Direction & Toolkit
+
+Working at the intersection of **plant biology, genomics, and trustworthy AI**: literature-scale curation, multimodal biological knowledge integration, and human-in-the-loop agent systems that scientists can audit and reproduce. Completing my Data Science MSc thesis and looking for a doctoral group pushing that frontier.
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-1e293b?style=flat-square&logo=python&logoColor=5cd0b3" alt="Python">
+  <img src="https://img.shields.io/badge/R-1e293b?style=flat-square&logo=r&logoColor=5cd0b3" alt="R">
+  <img src="https://img.shields.io/badge/SQL-1e293b?style=flat-square&logo=postgresql&logoColor=5cd0b3" alt="SQL">
+  <img src="https://img.shields.io/badge/scikit--learn-1e293b?style=flat-square&logo=scikitlearn&logoColor=5cd0b3" alt="scikit-learn">
+  <img src="https://img.shields.io/badge/pandas-1e293b?style=flat-square&logo=pandas&logoColor=5cd0b3" alt="pandas">
+  <img src="https://img.shields.io/badge/Bash-1e293b?style=flat-square&logo=gnubash&logoColor=5cd0b3" alt="Bash">
+  <img src="https://img.shields.io/badge/Claude_Code-1e293b?style=flat-square&logo=claude&logoColor=f0ac5f" alt="Claude Code">
+  <img src="https://img.shields.io/badge/Git-1e293b?style=flat-square&logo=git&logoColor=5cd0b3" alt="Git">
+  <img src="https://img.shields.io/badge/Docker-1e293b?style=flat-square&logo=docker&logoColor=5cd0b3" alt="Docker">
+  <img src="https://img.shields.io/badge/Astro-1e293b?style=flat-square&logo=astro&logoColor=5cd0b3" alt="Astro">
+</p>

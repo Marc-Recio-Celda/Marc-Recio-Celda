@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="236" viewBox="0 0 960 236" role="img" aria-labelledby="hl-t hl-d">
+  <title id="hl-t">Marc Recio — Plant Breeder and Data Scientist building verifiable AI systems</title>
+  <desc id="hl-d">Editorial profile header for Marc Recio highlighting plant breeding, genomics literature curation, compounding knowledge vaults, and experimental-controls AI tooling.</desc>
+  <defs>
+    <pattern id="g-l" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#e6e0d2" stroke-width="0.9"/>
+    </pattern>
+    <style>
+      .kicker { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11.5px; font-weight: 700; letter-spacing: 1.6px; fill: #1f7a5a; }
+      .name { font-family: Georgia, "Times New Roman", serif; font-size: 40px; font-weight: 700; fill: #14231b; letter-spacing: -0.6px; }
+      .role { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif; font-size: 16px; font-weight: 500; fill: #35473d; }
+      .sub { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif; font-size: 14px; fill: #586960; }
+      .tag { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 10.5px; font-weight: 600; fill: #1f7a5a; }
+      .node-txt { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 9.8px; font-weight: 600; fill: #35473d; }
+    </style>
+  </defs>
+
+  <!-- Warm paper surface matching Portfolio -->
+  <rect x="0.5" y="0.5" width="959" height="235" rx="16" fill="#f7f5ef" stroke="#d8d1c3"/>
+  <rect x="1" y="1" width="958" height="234" rx="15.5" fill="url(#g-l)" opacity="0.65"/>
+
+  <!-- Subtle emerald accent stripe on left -->
+  <rect x="0.5" y="28" width="4" height="180" rx="2" fill="#1f7a5a"/>
+
+  <!-- Left Editorial Typography -->
+  <text x="42" y="54" class="kicker">PLANT BREEDING  ·  DATA SCIENCE  ·  VERIFIABLE AI SYSTEMS</text>
+  <text x="42" y="106" class="name">Marc Recio</text>
+  <text x="42" y="140" class="role">Language-model pipelines for genomics literature curation,</text>
+  <text x="42" y="162" class="role">and agent systems verified like experiments.</text>
+  <text x="42" y="198" class="sub">From wet-lab assays to reproducible ML &amp; compounding knowledge workflows.</text>
+
+  <!-- Right Minimal Botanical-Graph Geometric Motif -->
+  <g transform="translate(648, 26)">
+    <rect x="0" y="0" width="280" height="184" rx="12" fill="#fbfaf5" stroke="#ddd6c7" stroke-width="1.2"/>
+
+    <!-- Rising verified baseline curve -->
+    <path d="M26 142 C 78 134, 114 112, 152 84 C 186 60, 214 46, 248 38" fill="none" stroke="#1f7a5a" stroke-width="2.4" stroke-linecap="round"/>
+    <!-- Subtle dashed stateless baseline -->
+    <path d="M26 146 L78 128 L78 146 L130 128 L130 146 L182 128 L182 146" fill="none" stroke="#c9bfb0" stroke-width="1.5" stroke-dasharray="4 4"/>
+
+    <!-- Connected research graph nodes -->
+    <line x1="72" y1="126" x2="152" y2="84" stroke="#1f7a5a" stroke-opacity="0.25" stroke-width="1.2"/>
+    <line x1="152" y1="84" x2="228" y2="96" stroke="#6d4a7c" stroke-opacity="0.35" stroke-width="1.2"/>
+    <line x1="152" y1="84" x2="244" y2="38" stroke="#1f7a5a" stroke-opacity="0.35" stroke-width="1.2"/>
+
+    <!-- Leaf / sprout emblem at top-right node -->
+    <path d="M244 38 C 244 27, 252 20, 261 21 C 259 30, 252 37, 244 38 Z" fill="#1f7a5a" fill-opacity="0.88"/>
+    <path d="M244 38 C 236 31, 232 23, 235 17 C 242 21, 245 29, 244 38 Z" fill="#2e9d76" fill-opacity="0.72"/>
+
+    <!-- Nodes -->
+    <circle cx="72" cy="126" r="5" fill="#fbfaf5" stroke="#1f7a5a" stroke-width="2.2"/>
+    <circle cx="152" cy="84" r="5.5" fill="#fbfaf5" stroke="#6d4a7c" stroke-width="2.2"/>
+    <circle cx="228" cy="96" r="4.5" fill="#fbfaf5" stroke="#b8561a" stroke-width="2"/>
+    <circle cx="244" cy="38" r="4.5" fill="#1f7a5a"/>
+
+    <!-- Crisp minimal captions inside card -->
+    <text x="16" y="26" class="tag">METHOD · CONTROLS · PROVENANCE</text>
+    <text x="140" y="168" text-anchor="middle" class="node-txt">3,989 checks · 32 suites · 15 gaps</text>
+  </g>
+</svg>
