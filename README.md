@@ -33,7 +33,7 @@ Curiosity took me from food science to plant breeding, and from there into data 
     <td width="50%" valign="top">
       <p><strong><a href="https://github.com/Marc-Recio-Celda/Aevifex-public">Aevifex</a></strong><br><sub><code>Flagship · Apache 2.0</code></sub></p>
       <p>A compounding second brain (<code>NEXUS</code>) paired with a verifiable agent harness that keeps plans, provenance, and safety rules under deterministic control. Verified by <strong>3,989</strong> automated checks across <strong>32</strong> suites (3,052 <code>PreToolUse</code> guard checks with 15 tracked gaps, 869 planted-fault checks, and 68 unit tests over 95 train/validation eval scenarios).</p>
-      <p><a href="https://github.com/Marc-Recio-Celda/Aevifex-public">Repo&nbsp;→</a> · <a href="https://marc-recio-celda.github.io/Aevifex-public/">Lifecycle&nbsp;→</a> · <a href="https://marc-recio-celda.github.io/Aevifex-public/demo/plan-tracker/">Plan&nbsp;(ES)&nbsp;→</a> · <a href="https://marc-recio-celda.github.io/Aevifex-public/demo/design-review/">Review&nbsp;Gate&nbsp;→</a></p>
+      <p><a href="https://github.com/Marc-Recio-Celda/Aevifex-public">Repo&nbsp;→</a> · <a href="https://marc-recio-celda.github.io/Aevifex-public/">Harness&nbsp;→</a> · <a href="https://marc-recio-celda.github.io/Aevifex-public/workflow/">Plan&nbsp;Workflow&nbsp;→</a> · <a href="https://marc-recio-celda.github.io/Aevifex-public/app/">App&nbsp;Tour&nbsp;→</a></p>
     </td>
     <td width="50%" valign="top">
       <p><strong><a href="https://marc-recio-celda.github.io/Portfolio/work/tfm/">Genomics Literature Curation</a></strong><br><sub><code>MSc Thesis · In Progress</code></sub></p>
@@ -77,9 +77,10 @@ Curiosity took me from food science to plant breeding, and from there into data 
   <sub>
     The system behind the work above &nbsp;·&nbsp;
     <a href="https://github.com/Marc-Recio-Celda/Aevifex-public"><strong>Inspect the code</strong></a> &nbsp;·&nbsp;
-    <a href="https://marc-recio-celda.github.io/Aevifex-public/"><strong>Animated lifecycle</strong></a> &nbsp;·&nbsp;
-    <a href="https://marc-recio-celda.github.io/Aevifex-public/demo/plan-tracker/"><strong>Live plan tracker (Spanish UI)</strong></a> &nbsp;·&nbsp;
-    <a href="https://marc-recio-celda.github.io/Aevifex-public/demo/design-review/"><strong>Design review gate</strong></a>
+    <a href="https://marc-recio-celda.github.io/Aevifex-public/"><strong>Harness sequence</strong></a> &nbsp;·&nbsp;
+    <a href="https://marc-recio-celda.github.io/Aevifex-public/workflow/"><strong>Plan workflow</strong></a> &nbsp;·&nbsp;
+    <a href="https://marc-recio-celda.github.io/Aevifex-public/app/"><strong>App tour</strong></a> &nbsp;·&nbsp;
+    <a href="https://marc-recio-celda.github.io/Aevifex-public/demo/design-review/"><strong>Review gate</strong></a>
   </sub>
 </p>
 

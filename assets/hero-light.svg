@@ -1,17 +1,25 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="236" viewBox="0 0 960 236" role="img" aria-labelledby="hl-t hl-d">
   <title id="hl-t">Marc Recio — Plant Breeder and Data Scientist building verifiable AI systems</title>
-  <desc id="hl-d">Editorial profile header for Marc Recio highlighting plant breeding, genomics literature curation, compounding knowledge vaults, and experimental-controls AI tooling.</desc>
+  <desc id="hl-d">Editorial profile header for Marc Recio featuring a self-explanatory compounding baseline chart comparing the NEXUS knowledge vault against stateless chat resets.</desc>
   <defs>
     <pattern id="g-l" width="24" height="24" patternUnits="userSpaceOnUse">
       <path d="M24 0H0V24" fill="none" stroke="#e6e0d2" stroke-width="0.9"/>
     </pattern>
+    <linearGradient id="fill-l" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1f7a5a" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#1f7a5a" stop-opacity="0.01"/>
+    </linearGradient>
     <style>
       .kicker { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11.5px; font-weight: 700; letter-spacing: 1.6px; fill: #1f7a5a; }
       .name { font-family: Georgia, "Times New Roman", serif; font-size: 40px; font-weight: 700; fill: #14231b; letter-spacing: -0.6px; }
       .role { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif; font-size: 16px; font-weight: 500; fill: #35473d; }
       .sub { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif; font-size: 14px; fill: #586960; }
-      .tag { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 10.5px; font-weight: 600; fill: #1f7a5a; }
-      .node-txt { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 9.8px; font-weight: 600; fill: #35473d; }
+      .tag { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 10px; font-weight: 700; letter-spacing: 0.7px; fill: #1f7a5a; }
+      .lbl-up { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Inter, sans-serif; font-size: 10.5px; font-weight: 700; fill: #19684c; }
+      .lbl-up-sub { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 9px; font-weight: 500; fill: #466657; }
+      .lbl-flat { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 9.2px; font-weight: 600; fill: #7c7468; }
+      .ax { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 8.5px; font-weight: 600; fill: #8b8275; }
+      .node-txt { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 9.6px; font-weight: 600; fill: #35473d; }
     </style>
   </defs>
 
@@ -29,32 +37,47 @@
   <text x="42" y="162" class="role">and agent systems verified like experiments.</text>
   <text x="42" y="198" class="sub">From wet-lab assays to reproducible ML &amp; compounding knowledge workflows.</text>
 
-  <!-- Right Minimal Botanical-Graph Geometric Motif -->
-  <g transform="translate(648, 26)">
-    <rect x="0" y="0" width="280" height="184" rx="12" fill="#fbfaf5" stroke="#ddd6c7" stroke-width="1.2"/>
+  <!-- Right Self-Explanatory Compounding Baseline Micro-Plot -->
+  <g transform="translate(644, 24)">
+    <rect x="0" y="0" width="286" height="188" rx="12" fill="#fbfaf5" stroke="#ddd6c7" stroke-width="1.2"/>
 
-    <!-- Rising verified baseline curve -->
-    <path d="M26 142 C 78 134, 114 112, 152 84 C 186 60, 214 46, 248 38" fill="none" stroke="#1f7a5a" stroke-width="2.4" stroke-linecap="round"/>
-    <!-- Subtle dashed stateless baseline -->
-    <path d="M26 146 L78 128 L78 146 L130 128 L130 146 L182 128 L182 146" fill="none" stroke="#c9bfb0" stroke-width="1.5" stroke-dasharray="4 4"/>
+    <!-- Chart title -->
+    <text x="16" y="22" class="tag">COMPOUNDING KNOWLEDGE</text>
 
-    <!-- Connected research graph nodes -->
-    <line x1="72" y1="126" x2="152" y2="84" stroke="#1f7a5a" stroke-opacity="0.25" stroke-width="1.2"/>
-    <line x1="152" y1="84" x2="228" y2="96" stroke="#6d4a7c" stroke-opacity="0.35" stroke-width="1.2"/>
-    <line x1="152" y1="84" x2="244" y2="38" stroke="#1f7a5a" stroke-opacity="0.35" stroke-width="1.2"/>
+    <!-- Subtle L-axes (baseline vs. projects) -->
+    <line x1="24" y1="40" x2="24" y2="146" stroke="#d9d1c2" stroke-width="1"/>
+    <line x1="24" y1="146" x2="266" y2="146" stroke="#d9d1c2" stroke-width="1"/>
+    <text x="16" y="149" text-anchor="middle" class="ax">0</text>
+    <text x="266" y="156" text-anchor="end" class="ax">projects →</text>
 
-    <!-- Leaf / sprout emblem at top-right node -->
-    <path d="M244 38 C 244 27, 252 20, 261 21 C 259 30, 252 37, 244 38 Z" fill="#1f7a5a" fill-opacity="0.88"/>
-    <path d="M244 38 C 236 31, 232 23, 235 17 C 242 21, 245 29, 244 38 Z" fill="#2e9d76" fill-opacity="0.72"/>
+    <!-- Soft gradient area under compounding curve -->
+    <path d="M24 144 C 72 136, 108 112, 152 84 C 188 62, 218 49, 250 42 L250 146 L24 146 Z" fill="url(#fill-l)"/>
 
-    <!-- Nodes -->
-    <circle cx="72" cy="126" r="5" fill="#fbfaf5" stroke="#1f7a5a" stroke-width="2.2"/>
-    <circle cx="152" cy="84" r="5.5" fill="#fbfaf5" stroke="#6d4a7c" stroke-width="2.2"/>
-    <circle cx="228" cy="96" r="4.5" fill="#fbfaf5" stroke="#b8561a" stroke-width="2"/>
-    <circle cx="244" cy="38" r="4.5" fill="#1f7a5a"/>
+    <!-- Stateless sawtooth curve dropping back to 0 each time -->
+    <path d="M24 145 L72 123 L72 145 L120 123 L120 145 L168 123 L168 145" fill="none" stroke="#a69c8e" stroke-width="1.5" stroke-dasharray="4 3"/>
+    <text x="176" y="138" class="lbl-flat">stateless reset</text>
 
-    <!-- Crisp minimal captions inside card -->
-    <text x="16" y="26" class="tag">METHOD · CONTROLS · PROVENANCE</text>
-    <text x="140" y="168" text-anchor="middle" class="node-txt">3,989 checks · 32 suites · 15 gaps</text>
+    <!-- Rising NEXUS compounding curve -->
+    <path d="M24 144 C 72 136, 108 112, 152 84 C 188 62, 218 49, 250 42" fill="none" stroke="#1f7a5a" stroke-width="2.5" stroke-linecap="round"/>
+
+    <!-- Direct label for rising curve in open upper-left space -->
+    <text x="34" y="48" class="lbl-up">NEXUS vault</text>
+    <text x="34" y="60" class="lbl-up-sub">higher floor each run</text>
+
+    <!-- Botanical sprout at top-right apex -->
+    <path d="M250 42 C 250 31, 258 24, 267 25 C 265 34, 258 41, 250 42 Z" fill="#1f7a5a" fill-opacity="0.90"/>
+    <path d="M250 42 C 242 35, 238 27, 241 21 C 248 25, 251 33, 250 42 Z" fill="#2e9d76" fill-opacity="0.72"/>
+
+    <!-- Verified project milestone nodes -->
+    <circle cx="84" cy="119" r="4.5" fill="#fbfaf5" stroke="#1f7a5a" stroke-width="2.2"/>
+    <circle cx="152" cy="84" r="5" fill="#fbfaf5" stroke="#1f7a5a" stroke-width="2.2"/>
+    <circle cx="250" cy="42" r="4.2" fill="#1f7a5a"/>
+    <text x="80" y="108" text-anchor="middle" class="ax">P1</text>
+    <text x="165" y="96" text-anchor="middle" class="ax">P2</text>
+    <text x="236" y="58" text-anchor="middle" class="ax">P3</text>
+
+    <!-- Footer verification strip -->
+    <line x1="16" y1="162" x2="270" y2="162" stroke="#ebe5d8" stroke-width="1"/>
+    <text x="143" y="177" text-anchor="middle" class="node-txt">3,989 checks · 32 suites · 15 gaps</text>
   </g>
 </svg>
